@@ -1,3 +1,3 @@
 export interface Borrowable {
-  borrow(reader: string): void;
+  borrow(userName: string): void;
 }
